@@ -1,3 +1,5 @@
+# Lab Exercise: Using Terraform to Create a Docker Container on Ubuntu
+
 ## Overview
 In this lab, you will learn how to use Terraform to manage Docker containers on Ubuntu. You'll create a simple Terraform configuration that deploys a Docker container running nginx web server.
 
@@ -76,7 +78,7 @@ terraform {
   required_providers {
     docker = {
       source  = "kreuzwerker/docker"
-      version = "~> 3.0.0"
+      version = "~> 3.0"
     }
   }
 }
@@ -337,7 +339,7 @@ terraform {
   required_providers {
     docker = {
       source  = "kreuzwerker/docker"
-      version = "~> 3.0.0"
+      version = "~> 3.0"
     }
   }
 }
@@ -379,7 +381,7 @@ terraform {
   required_providers {
     docker = {
       source  = "kreuzwerker/docker"
-      version = "~> 3.0.0"
+      version = "~> 3.0"
     }
   }
 }
